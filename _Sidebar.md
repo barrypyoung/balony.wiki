@@ -5,10 +5,10 @@
  * Using Balony
   * [[Overview|Overview]]
   * [[Image Preparation|ImagePreparation ]]
-  * [[Image Segmentation|ImageSegmentation]
+  * [[Image Segmentation|ImageSegmentation]]
   * [[Image Analysis|ImageAnalysis]]
    * [[Thresholding|Thresholding]]
-   * [[Grid Presets|GridPresets]
+   * [[Grid Presets|GridPresets]]
    * [[Gridding|Gridding]]
    * [[Quantiation|Quantitation]]
   * [[Scoring|Scoring]]
@@ -18,7 +18,7 @@
    * [[Gene Information|GeneInfo]]
   * [[Options|Options]]
  * Tutorial
-  * [[Getting Started|Tutorial1]
+  * [[Getting Started|Tutorial1]]
   * [[Image Segmentation|Tutorial2]]
   * [[Colony Measurement|Tutorial3]]
   * [[Data Scoring|Tutorial4]]
