@@ -1,5 +1,5 @@
  * Getting Started
-  * [About About Balony]
+  * [[About Balony|About]]
   * [SystemRequirements System Requirements]
   * [Installation]
  * Using Balony
