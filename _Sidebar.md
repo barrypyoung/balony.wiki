@@ -3,8 +3,8 @@
   * [[System Requirements|SystemRequirements]]
   * [[Installation|Installation]]
  * Using Balony
-  * [Overview]
-  * [ImagePreparation Image Preparation]
+  * [[Overview|Overview]]
+  * [[Image Preparation|ImagePreparation ]]
   * [ImageSegmentation Image Segmentation]
   * [ImageAnalysis Image Analysis]
    * [Thresholding]
