@@ -1,7 +1,7 @@
  * Getting Started
   * [[About Balony|About]]
   * [[System Requirements|SystemRequirements]]
-  * [Installation]
+  * [[Installation|Installation]]
  * Using Balony
   * [Overview]
   * [ImagePreparation Image Preparation]
