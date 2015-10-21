@@ -2,4 +2,4 @@ Balony is a software package for the analysis of images of plates containing arr
 
 ![http://img442.imageshack.us/img442/5303/fig3web.png](http://img442.imageshack.us/img442/5303/fig3web.png)
 
-Please follow the links to the left for further information.
+Please follow the links to the right for further information.
