@@ -6,4 +6,4 @@ Analysis of images using Balony is a multi-step process. Typically, the user wil
  * Analysis of the scored data to determine genes of interest.
  * Exporting the analyzed data to external programs or services to further interrogate data sets.
 
-![Overview](https://balony.googlecode.com/svn/wiki/overview-web.png)
+![Overview](https://github.com/barrypyoung/balony/blob/master/wiki/overview-web.png)
