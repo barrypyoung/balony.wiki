@@ -1,4 +1,4 @@
-[[Introduction|Home]]
+ * [[Introduction|Home]]
  * Getting Started
   * [[About Balony|About]]
   * [[System Requirements|SystemRequirements]]
